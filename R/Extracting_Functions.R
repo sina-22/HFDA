@@ -2,6 +2,7 @@
 
 ################################################################################
 #finds the quantiles and exception rates for one time step in a day
+#' @export
 quantileCalculator <- function(rates, observed){
   quant01  <- quantile(rates, 0.01 )[[1]]
   quant025 <- quantile(rates, 0.025)[[1]]
@@ -27,6 +28,7 @@ quantileCalculator <- function(rates, observed){
 
 
 #finds the quantiles and exception rates for all day
+#' @export
 quantileExtractor <- function(inputList){
   n <- length(inputList$Data)
   
@@ -83,6 +85,7 @@ quantileExtractor <- function(inputList){
 }
 
 #returns max likelihood and alpha and Garch parameters for all day
+#' @export
 parameterExtractor <- function(inputList){
   
   n <- length(inputList$Data)
@@ -120,7 +123,7 @@ parameterExtractor <- function(inputList){
               "garch_alpha1" = alpha1,
               "garch_beta1" = beta1))
 }
-
+#' @export
 dataExtractor <- function(dataList, inc){
   
   models_index <- 1
