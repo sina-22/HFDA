@@ -1,4 +1,4 @@
-
+#' @export
 Cleaning_High_Frequency <- function(df, tik){
 
   #make the dataframe from data
@@ -78,7 +78,7 @@ Cleaning_High_Frequency <- function(df, tik){
 }
 
 
-
+#' @export
 Cleaning_High_Frequency_mid <- function(df, tik){
 
   #make the dataframe from data
@@ -126,7 +126,7 @@ Cleaning_High_Frequency_mid <- function(df, tik){
 ################################################################################
 
 
-
+#' @export
 Returns_High_Frequency <- function(df){
 
   dataFrame <- data.frame(df)
@@ -161,7 +161,7 @@ Returns_High_Frequency <- function(df){
 ################################################################################
 ################################################################################
 ################################################################################
-
+#' @export
 Interarival_High_Frequency <- function(df){
 
   dataFrame <- data.frame(df)
